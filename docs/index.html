@@ -8,6 +8,7 @@
     name="description"
     content="Personal collection of reusable SKILL.md workflows for Claude Code, OpenAI Codex, Gemini CLI, Cursor, Antigravity, and GitHub Copilot."
   />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <!-- Google Fonts: Syne (Display), Poppins (Body & UI), JetBrains Mono (Code & CLI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -587,10 +588,6 @@
       }
     }
 
-    .section-alt {
-      background-color: var(--bg-code);
-    }
-
     .section-eyebrow {
       display: inline-flex;
       align-items: center;
@@ -686,10 +683,6 @@
     @media (min-width: 960px) {
       .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .skills-grid .extensible-card:nth-child(odd):last-child {
-        grid-column: 1 / -1;
       }
     }
 
@@ -830,177 +823,8 @@
       gap: 0.75rem;
     }
 
-    /* Extensible Architecture Side Card */
-    .extensible-card {
-      background: rgba(20, 13, 11, 0.62);
-      border: 1px dashed rgba(255, 138, 76, 0.3);
-    }
-
-    .extensible-title {
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--text-ivory);
-      margin: 1rem 0 0.75rem;
-    }
-
-    .extensible-steps {
-      list-style: none;
-      display: grid;
-      gap: 0.85rem;
-      margin: 1.5rem 0;
-    }
-
-    .extensible-steps li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.7rem;
-      font-size: 0.85rem;
-      color: var(--text-sand);
-    }
-
-    .step-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 1.45rem;
-      height: 1.45rem;
-      border-radius: 50%;
-      background: rgba(255, 87, 34, 0.18);
-      border: 1px solid rgba(255, 87, 34, 0.4);
-      color: var(--accent-coral);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      flex-shrink: 0;
-      margin-top: 0.1rem;
-    }
-
     /* =========================================================================
-       9. REPOSITORY STRUCTURE EXPLORER
-    ========================================================================= */
-    .repo-explorer {
-      position: relative;
-      z-index: 2;
-      margin-top: 2.75rem;
-      display: grid;
-      grid-template-columns: 1fr;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-copper);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-    }
-
-    @media (min-width: 900px) {
-      .repo-explorer {
-        grid-template-columns: 330px 1fr;
-      }
-    }
-
-    .repo-sidebar {
-      background: var(--bg-elevated);
-      border-bottom: 1px solid var(--border-copper);
-      padding: 1.25rem;
-    }
-
-    @media (min-width: 900px) {
-      .repo-sidebar {
-        border-bottom: none;
-        border-right: 1px solid var(--border-copper);
-      }
-    }
-
-    .repo-sidebar-header {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--text-muted);
-      padding: 0 0.5rem 0.85rem;
-      border-bottom: 1px solid rgba(255, 138, 76, 0.12);
-      margin-bottom: 0.85rem;
-    }
-
-    .file-tree {
-      list-style: none;
-      display: grid;
-      gap: 0.35rem;
-    }
-
-    .file-btn {
-      width: 100%;
-      text-align: left;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.62rem 0.78rem;
-      border-radius: var(--radius-md);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-sand);
-      border: 1px solid transparent;
-      transition: all var(--transition-smooth);
-    }
-
-    .file-btn:hover {
-      background: rgba(255, 138, 76, 0.08);
-      color: var(--text-ivory);
-    }
-
-    .file-btn.active {
-      background: rgba(255, 87, 34, 0.16);
-      border-color: rgba(255, 87, 34, 0.42);
-      color: var(--accent-peach);
-      font-weight: 500;
-    }
-
-    .repo-viewer {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-      background: var(--bg-code);
-    }
-
-    .repo-viewer-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 1rem 1.4rem;
-      background: rgba(20, 13, 11, 0.8);
-      border-bottom: 1px solid var(--border-copper);
-    }
-
-    .repo-file-path {
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      color: var(--accent-coral);
-      font-weight: 500;
-    }
-
-    .repo-file-purpose {
-      padding: 0.85rem 1.4rem;
-      background: rgba(255, 87, 34, 0.06);
-      border-bottom: 1px solid rgba(255, 138, 76, 0.12);
-      font-size: 0.84rem;
-      color: var(--text-sand);
-    }
-
-    .repo-code-content {
-      padding: 1.4rem;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      line-height: 1.68;
-      color: var(--text-ivory);
-      overflow-x: auto;
-      white-space: pre;
-      max-height: 410px;
-      overflow-y: auto;
-    }
-
-    /* =========================================================================
-       10. SKILL.MD INSPECTOR MODAL
+       9. SKILL.MD INSPECTOR MODAL
     ========================================================================= */
     .modal-backdrop {
       position: fixed;
@@ -1221,7 +1045,6 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#install" class="nav-link">Install</a>
-        <a href="#structure" class="nav-link">Structure</a>
       </nav>
 
       <a
@@ -1262,7 +1085,7 @@
         <div class="hero-content reveal">
           <div class="hero-pill">
             <span aria-hidden="true">🔥</span>
-            <span>Open Standard SKILL.md · v1.4.0</span>
+            <span>Open Standard SKILL.md · v1.5.0</span>
           </div>
 
           <h1 class="hero-title">
@@ -1370,56 +1193,6 @@
 
         <!-- Dynamic Skills Grid -->
         <div id="skills-grid" class="skills-grid reveal"></div>
-      </div>
-    </section>
-
-    <!-- =======================================================================
-         INTERACTIVE REPOSITORY STRUCTURE EXPLORER
-    ======================================================================== -->
-    <section id="structure" class="section section-alt" style="scroll-margin-top: 4rem;">
-      <!-- Kinetic Background Watermark -->
-      <div
-        class="kinetic-watermark"
-        style="top: 2.25rem; left: 2%;"
-        data-parallax-speed="0.22"
-        data-parallax-axis="horizontal"
-        aria-hidden="true"
-      >
-        ADAPTERS
-      </div>
-
-      <div class="container">
-        <div class="reveal">
-          <div class="section-eyebrow">
-            <span aria-hidden="true">📦</span>
-            <span>Multi-Marketplace Manifests</span>
-          </div>
-          <h2 class="section-title">Single Repository, Every Marketplace</h2>
-          <p class="section-desc">
-            Select any file in the repository tree to inspect how <code class="inline-code">gabrandalisse/skills</code> exposes the exact same skill definitions natively across Claude Code, OpenAI Codex, Gemini CLI, and <code class="inline-code">skills.sh</code>.
-          </p>
-        </div>
-
-        <div class="repo-explorer reveal">
-          <!-- Left Column: Interactive File Tree -->
-          <aside class="repo-sidebar" aria-label="Repository file tree">
-            <div class="repo-sidebar-header">gabrandalisse/skills</div>
-            <ul id="repo-tree" class="file-tree" role="listbox" aria-label="Select repository file"></ul>
-          </aside>
-
-          <!-- Right Column: Dynamic File Preview -->
-          <div class="repo-viewer">
-            <div class="repo-viewer-header">
-              <span id="viewer-file-path" class="repo-file-path"></span>
-              <button type="button" id="viewer-copy-btn" class="btn-secondary" style="padding: 0.42rem 0.85rem; font-size: 0.78rem;">
-                <span aria-hidden="true">📋</span>
-                <span id="viewer-copy-label">Copy File</span>
-              </button>
-            </div>
-            <div id="viewer-file-purpose" class="repo-file-purpose"></div>
-            <pre id="viewer-code-content" class="repo-code-content"></pre>
-          </div>
-        </div>
       </div>
     </section>
   </main>
@@ -1719,18 +1492,18 @@ Once confirmed:
         renderedHtml: '<span class="cmd-prompt">$ </span>npx skills add gabrandalisse/skills'
       },
       claude: {
-        hint: 'Registers the marketplace and installs the skills directly inside Claude Code.',
+        hint: 'Registers the marketplace and installs the skill bundle directly inside Claude Code.',
         rawCommand:
-          '/plugin marketplace add gabrandalisse/skills\n/plugin install to-hexagonal-architecture@gabrandalisse-skills\n/plugin install jira-ticket-creator@gabrandalisse-skills',
+          '/plugin marketplace add gabrandalisse/skills\n/plugin install gabrandalisse@gabrandalisse-skills',
         renderedHtml:
-          '<span class="cmd-prompt">&gt; </span>/plugin marketplace add gabrandalisse/skills\n<span class="cmd-prompt">&gt; </span>/plugin install to-hexagonal-architecture@gabrandalisse-skills\n<span class="cmd-prompt">&gt; </span>/plugin install jira-ticket-creator@gabrandalisse-skills'
+          '<span class="cmd-prompt">&gt; </span>/plugin marketplace add gabrandalisse/skills\n<span class="cmd-prompt">&gt; </span>/plugin install gabrandalisse@gabrandalisse-skills'
       },
       codex: {
         hint: 'Adds the Codex marketplace and installs the skill bundle for Codex CLI & ChatGPT Desktop.',
         rawCommand:
-          'codex plugin marketplace add gabrandalisse/skills\ncodex plugin add gabrandalisse-skills@gabrandalisse-skills',
+          'codex plugin marketplace add gabrandalisse/skills\ncodex plugin add gabrandalisse@gabrandalisse-skills',
         renderedHtml:
-          '<span class="cmd-prompt">$ </span>codex plugin marketplace add gabrandalisse/skills\n<span class="cmd-prompt">$ </span>codex plugin add gabrandalisse-skills@gabrandalisse-skills'
+          '<span class="cmd-prompt">$ </span>codex plugin marketplace add gabrandalisse/skills\n<span class="cmd-prompt">$ </span>codex plugin add gabrandalisse@gabrandalisse-skills'
       },
       gemini: {
         hint: 'Installs the standalone skills directly from GitHub into Gemini CLI.',
@@ -1742,123 +1515,7 @@ Once confirmed:
     };
 
     // =========================================================================
-    // 4. REPOSITORY STRUCTURE EXPLORER FILES
-    // =========================================================================
-    const REPO_FILES = [
-      {
-        path: '.agents/plugins/marketplace.json',
-        purpose: 'OpenAI Codex Marketplace catalog exposing the root repository as an installable plugin.',
-        content: JSON.stringify(
-          {
-            name: 'gabrandalisse-skills',
-            plugins: [
-              {
-                name: 'gabrandalisse-skills',
-                source: './'
-              }
-            ]
-          },
-          null,
-          2
-        )
-      },
-      {
-        path: '.claude-plugin/marketplace.json',
-        purpose: 'Claude Code Plugin Marketplace manifest mapping individual skills to slash-command installs.',
-        content: JSON.stringify(
-          {
-            name: 'gabrandalisse-skills',
-            owner: {
-              name: 'Gabriel Andres Brandalisse'
-            },
-            plugins: [
-              {
-                name: 'to-hexagonal-architecture',
-                source: './skills/to-hexagonal-architecture',
-                description:
-                  'Analyze an existing codebase in any language or framework and produce a phased, zero-breaking-change refactoring plan to migrate it to Hexagonal Architecture (Ports and Adapters).'
-              },
-              {
-                name: 'jira-ticket-creator',
-                source: './skills/jira-ticket-creator',
-                description:
-                  'Creates well-structured Jira tickets (defaulting to Story) via the Atlassian MCP server. Gathers codebase/technical context, enforces repository naming conventions, separates Acceptance Criteria from DoD, and generates all ticket content in Spanish.'
-              }
-            ]
-          },
-          null,
-          2
-        )
-      },
-      {
-        path: '.codex-plugin/plugin.json',
-        purpose: 'OpenAI Codex plugin metadata paired with the sibling skills/ directory.',
-        content: JSON.stringify(
-          {
-            name: 'gabrandalisse-skills',
-            version: '1.4.0',
-            description: 'Reusable AI agent skills for software architecture and engineering workflows.',
-            author: {
-              name: 'Gabriel Andres Brandalisse'
-            },
-            repository: 'https://github.com/gabrandalisse/skills'
-          },
-          null,
-          2
-        )
-      },
-      {
-        path: 'gemini-extension.json',
-        purpose: 'Gemini CLI Extension manifest enabling one-command installation of all skills under /skills.',
-        content: JSON.stringify(
-          {
-            name: 'gabrandalisse-skills',
-            version: '1.4.0',
-            description: 'Reusable AI agent skills for software architecture and engineering workflows.'
-          },
-          null,
-          2
-        )
-      },
-      {
-        path: 'CHANGELOG.md',
-        purpose: 'Release history synchronized with gemini-extension.json and plugin.json.',
-        content: `# Changelog
-
-## [1.4.0] - 2026-11-25
-### Added
-- \`jira-ticket-creator\`: new skill to draft and create structured Jira tickets in Spanish via the Atlassian MCP server with active codebase context discovery, single/multi-repo naming conventions, and AC/DoD separation.
-
-## [1.3.0] - 2026-11-22
-### Changed
-- Landing page modified
-
-## [1.2.0] - 2026-11-20
-### Added
-- Landing page
-
-## [1.1.0] - 2026-11-20
-### Added
-- Codex Marketplace support for all skills
-
-## [1.0.0] - 2026-11-20
-### Added
-- \`to-hexagonal-architecture\`: initial version with multi-stack support and strict plan mode.`
-      },
-      {
-        path: 'skills/to-hexagonal-architecture/SKILL.md',
-        purpose: 'Portable open-standard SKILL.md prompt and protocol for Hexagonal Architecture migrations.',
-        content: TO_HEXAGONAL_SKILL_MD
-      },
-      {
-        path: 'skills/jira-ticket-creator/SKILL.md',
-        purpose: 'Portable open-standard SKILL.md prompt and protocol for creating Jira tickets via Atlassian MCP.',
-        content: JIRA_TICKET_CREATOR_SKILL_MD
-      }
-    ];
-
-    // =========================================================================
-    // 5. UTILITY FUNCTIONS (Safe Clipboard, File Download, Toast, Escape)
+    // 4. UTILITY FUNCTIONS (Safe Clipboard, File Download, Toast, Escape)
     // =========================================================================
     let toastTimer = null;
 
@@ -2041,48 +1698,7 @@ Once confirmed:
         )
         .join('');
 
-      const extensibleCardHtml = `
-        <aside class="tilt-card extensible-card" data-tilt data-tilt-max="3.5">
-          <div>
-            <span class="skill-badge">
-              <span aria-hidden="true">⚡</span>
-              <span>Modular Repository</span>
-            </span>
-            <h3 class="extensible-title">Built to Grow With New Workflows</h3>
-            <p class="skill-summary">
-              Every skill lives in its own isolated folder under <code class="inline-code">skills/&lt;skill-name&gt;/SKILL.md</code>. Adding new engineering workflows automatically exposes them across every configured marketplace.
-            </p>
-            <ul class="extensible-steps">
-              <li>
-                <span class="step-num">1</span>
-                <span>Add a new <code class="inline-code">SKILL.md</code> directory with focused YAML frontmatter triggers.</span>
-              </li>
-              <li>
-                <span class="step-num">2</span>
-                <span>Register the entry in <code class="inline-code">.claude-plugin/marketplace.json</code> and bump manifest versions.</span>
-              </li>
-              <li>
-                <span class="step-num">3</span>
-                <span>Push to <code class="inline-code">main</code> — instant availability across Claude Code, Codex, Gemini CLI, and <code class="inline-code">skills.sh</code>.</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="card-actions">
-            <a
-              href="https://github.com/gabrandalisse/skills"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-secondary"
-              style="width: 100%;"
-            >
-              <span>View Repository on GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </aside>`;
-
-      grid.innerHTML = cardsHtml + extensibleCardHtml;
+      grid.innerHTML = cardsHtml;
       initTiltCards();
     }
 
@@ -2166,61 +1782,7 @@ Once confirmed:
     }
 
     // =========================================================================
-    // 9. INTERACTIVE REPOSITORY STRUCTURE EXPLORER
-    // =========================================================================
-    let selectedRepoIndex = 0;
-
-    function renderRepoExplorer() {
-      const tree = document.getElementById('repo-tree');
-      const filePathEl = document.getElementById('viewer-file-path');
-      const filePurposeEl = document.getElementById('viewer-file-purpose');
-      const codeEl = document.getElementById('viewer-code-content');
-
-      tree.innerHTML = REPO_FILES.map((file, index) => {
-        const isActive = index === selectedRepoIndex;
-        return `
-          <li>
-            <button
-              type="button"
-              role="option"
-              aria-selected="${isActive ? 'true' : 'false'}"
-              class="file-btn ${isActive ? 'active' : ''}"
-              onclick="selectRepoFile(${index})"
-            >
-              <span aria-hidden="true">📄</span>
-              <span>${escapeHtml(file.path)}</span>
-            </button>
-          </li>`;
-      }).join('');
-
-      const activeFile = REPO_FILES[selectedRepoIndex];
-      filePathEl.textContent = activeFile.path;
-      filePurposeEl.textContent = activeFile.purpose;
-      codeEl.textContent = activeFile.content;
-    }
-
-    function selectRepoFile(index) {
-      selectedRepoIndex = index;
-      renderRepoExplorer();
-    }
-
-    function initRepoCopy() {
-      const copyBtn = document.getElementById('viewer-copy-btn');
-      const copyLabel = document.getElementById('viewer-copy-label');
-
-      copyBtn.addEventListener('click', () => {
-        const activeFile = REPO_FILES[selectedRepoIndex];
-        copyTextToClipboard(activeFile.content, () => {
-          copyLabel.textContent = 'Copied!';
-          setTimeout(() => {
-            copyLabel.textContent = 'Copy File';
-          }, 1800);
-        });
-      });
-    }
-
-    // =========================================================================
-    // 10. GPU PARALLAX, SCROLL PROGRESS, REVEAL & 3D CARD TILT
+    // 8. GPU PARALLAX, SCROLL PROGRESS, REVEAL & 3D CARD TILT
     // =========================================================================
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -2365,8 +1927,6 @@ Once confirmed:
     initCategoryFilters();
     renderSkillsCatalog();
     initModal();
-    renderRepoExplorer();
-    initRepoCopy();
     initRevealObserver();
     initScrollEffects();
   </script>
